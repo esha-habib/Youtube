@@ -1,0 +1,266 @@
+.nav{
+    width: 100%;
+    height: 60px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+   
+    
+}
+.nav i{
+    font-size: larger;
+    margin-left: 20px;
+}
+.logo img{
+    height: 50px;
+    width: 120px;
+    margin-top: 10px;
+    margin-left: 30px;
+
+}
+.search input{
+    width: 500px;
+    height: 30px;
+    margin-left: 50px;
+    border-top-left-radius:20px ;
+     border-bottom-left-radius:20px ;
+    background-color: rgb(254, 255, 255);
+    font-size: large;
+    margin-left: 160px;
+    border-color: rgb(180, 188, 194);
+    color: rgb(180, 188, 194) ;
+}
+
+.search2{ 
+    height: 36px;
+    background-color: rgb(242, 243, 245);
+  
+    margin-left: 0px;
+    margin-top: 0px;
+    width: 40px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+   
+}
+.search2 i{
+   margin-top:10px ;
+   margin-left: 10px;
+}
+    
+.plus{
+    display: flex;
+    height:30px ;
+    width: 100px;
+    background-color: #e9ebec;
+   align-items: center;
+    margin-left: 10px;
+    border-radius: 20px;
+    margin-left: 160px;
+}
+.mike{
+    height: 40px;
+    background-color: rgb(241, 243, 244);
+   align-items: center;
+    margin-left: 10px;
+    border-radius: 50px;
+    width: 40px;
+    justify-content: center;
+}
+.mike i{
+    margin-top: 10px;
+    margin-left: 12px;
+}
+.plus i{
+   
+    margin-right: 10px;
+}
+.plus p{
+    font-size: large;
+    margin-top: 12px;
+}
+.bell{
+    height: 40px;
+    
+   align-items: center;
+    margin-left: 10px;
+    
+    width: 40px;
+    justify-content: center;
+}
+.bell i{
+    margin-top: 10px;
+    margin-left: 12px;
+    font-size: 25px;
+}
+.pic img{
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    margin-left: 20px;
+    
+}
+.left{
+    height: 100%;
+    width: 200px;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    overflow-y: scroll;
+    scrollbar-width: 0px;
+    z-index: 10;
+    background-color: white;
+}
+.home{
+    display: flex;
+}
+.shorts{
+    display: flex;
+}
+
+.subs{
+    display: flex;
+}
+.you{
+    display: flex;
+
+}
+.history{
+    display: flex;
+}
+.play{
+    display: flex;
+}
+.video{
+    display: flex;
+}
+.watch{
+    display: flex;
+}
+.thumb{
+    display: flex;
+}
+.pic2 img{
+height: 30px;
+width: 30px;
+border-radius: 20px;
+margin-top: 10px;
+margin-left: 9px;
+margin-right: 20px;
+
+}
+.pic2{
+    display: flex;
+   
+}
+.show{
+    display: flex;
+    margin-left: 10px;
+}
+.left i{
+    margin-top: 16px;
+    margin-left: 10px;
+    margin-right: 20px;
+}
+.left h3{
+    margin-left: 10px;
+}
+.left h2{
+    margin-left: 10px;
+}
+.trend{
+    display: flex;
+}
+.music{
+    display: flex;
+}
+.game{
+    display: flex;
+}
+.news{
+    display: flex;
+}
+.sport{
+    display: flex;
+}
+.you i{
+    margin: 20px;
+}
+.left2{
+  
+   height: 100%;
+   width: 90px;
+   background-color:white;
+}
+.left2 i{
+    margin-left: 20px;
+    align-items: center;margin-top: 10px;
+}
+.home2 p{
+    margin-left: 10px;
+    
+}.subs2{
+    margin-left: 0px;
+}
+.shorts2 p{
+    margin-left: 10px;
+}
+.me p{
+    margin-left: 15px;
+}
+.right{
+    height: 100%;
+    width:100%;
+    background-color: white;
+    margin-left: 2px;
+   
+}
+.blocks button{
+    margin-left: 20px;
+    border-radius: 7px;
+    outline: none;
+    border: none;
+    width: auto;
+    font-size: medium;
+}
+.nav2{
+    display: flex;
+}
+.song1{
+    height: 300px;
+    width: 400px;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+   
+   
+}
+.song1 img{
+    height: 200px;
+    width:380px;
+   
+    border-radius: 10px;
+}
+.song1 span{
+ align-items: center;
+ font-size: large;
+ margin-top: 10px;
+ display: flex;
+ justify-content: space-between;
+}
+.main{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+span i{
+   margin-right: 19px;
+  
+}
+
+.song1 img:hover{
+    cursor: pointer;
+    background-color: rgba(12, 10, 10, 0.437);
+    z-index: 20;
+
+}
